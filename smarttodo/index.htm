@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <H2>Smart to do apple</H2>
+    <input type"text"Id="task input" placeholder="enter task">
+    <button id="add&">Add</button>
+    <ul id="tasklist"></ul>
+    <p>total task :<span id="count">0</span></p>
+    const input=doc.id("task input");
+    const add&=doc.id("addbtn");
+    const list =doc.id("tasklist");
+    const count = doc.id("count");
+    let taskconut=0;
+    let tasktext=input.value.train();
+    if(tasktext==="") return ;
+let li= document.createelement("li");
+li.innerhtml=
+${tasktext}
+<button class="delete">X</button>;
+list.appeardchild(li);
+taskcount++;
+count innertext=taskcount;
+</body>
+</html>
